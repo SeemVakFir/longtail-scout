@@ -28,7 +28,7 @@ survivors, and explains every number with a link back to the data behind it.
 
 ## Demo
 
-- 🎥 Demo video (≤ 3 min): _TODO — add YouTube/Loom/X link before submission_
+- 🎥 Demo video (2 min, ≤ 3 min limit): https://youtu.be/ugYu1qHHqGY
 - 📸 Screenshots:
 
 ![Wrapped SOL memo — kept, score 28/100](assets/memo-wrapped-sol.png)
