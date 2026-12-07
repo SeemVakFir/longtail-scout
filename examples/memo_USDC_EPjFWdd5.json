@@ -1,0 +1,52 @@
+{
+  "token": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "symbol": "?",
+    "name": null
+  },
+  "generated_at": "2026-12-07T08:30:07.613712+00:00",
+  "discovery_source": "manual (memo command)",
+  "screening": {
+    "kept": false,
+    "drop_reasons": [
+      "mint authority still live on-chain \u2014 supply can be inflated by BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG (Solana RPC getAccountInfo)",
+      "freeze authority still live on-chain \u2014 holder accounts can be frozen by 7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar (Solana RPC getAccountInfo)"
+    ],
+    "flags": [
+      "CoinGecko token_info: CoinGecko /onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v -> HTTP 401: {\"status\":{\"timestamp\":\"2026-12-07T08:30:11.813Z\",\"error_code\":401,\"error_message\":\"Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en",
+      "CoinGecko token_pools: CoinGecko /onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/pools -> HTTP 401: {\"status\":{\"timestamp\":\"2026-12-07T08:30:17.935Z\",\"error_code\":401,\"error_message\":\"Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en"
+    ]
+  },
+  "score": null,
+  "coingecko": {
+    "pool_address": null,
+    "pool_name": null,
+    "dex": null,
+    "pool_created_at": null,
+    "reserve_in_usd": null,
+    "fdv_usd": null,
+    "market_cap_usd": null,
+    "base_token_price_usd": null,
+    "price_change_pct": {},
+    "volume_usd": {},
+    "token_price_usd": null,
+    "token_total_supply": null,
+    "gt_score": null
+  },
+  "solana_rpc": {
+    "authorities_known": true,
+    "mint_authority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+    "freeze_authority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+    "decimals": 6,
+    "supply_ui": 8165793825.761117,
+    "error": null,
+    "largest_accounts_error": "getTokenLargestAccounts failed: RPC getTokenLargestAccounts still rate-limited after retries: HTTP 429 from RPC (getTokenLargestAccounts)"
+  },
+  "concentration": {
+    "top1_pct": null,
+    "top10_pct": null,
+    "source": null,
+    "supply_denominator_source": null
+  },
+  "attribution": "Market and on-chain data by CoinGecko API (https://www.coingecko.com/en/api)."
+}

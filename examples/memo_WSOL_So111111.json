@@ -1,0 +1,84 @@
+{
+  "token": {
+    "mint": "So11111111111111111111111111111111111111112",
+    "symbol": "?",
+    "name": null
+  },
+  "generated_at": "2026-12-07T08:29:41.315894+00:00",
+  "discovery_source": "manual (memo command)",
+  "screening": {
+    "kept": true,
+    "drop_reasons": [],
+    "flags": [
+      "CoinGecko token_info: CoinGecko /onchain/networks/solana/tokens/So11111111111111111111111111111111111111112 -> HTTP 401: {\"status\":{\"timestamp\":\"2026-12-07T08:29:42.646Z\",\"error_code\":401,\"error_message\":\"Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en",
+      "CoinGecko token_pools: CoinGecko /onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/pools -> HTTP 401: {\"status\":{\"timestamp\":\"2026-12-07T08:29:48.670Z\",\"error_code\":401,\"error_message\":\"Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en"
+    ]
+  },
+  "score": {
+    "total": 28.0,
+    "verdict": "pass",
+    "components": [
+      {
+        "name": "Liquidity",
+        "points": 0.0,
+        "max_points": 25.0,
+        "reason": "no reserve_in_usd reported by CoinGecko \u2014 scored 0, not guessed"
+      },
+      {
+        "name": "Activity",
+        "points": 0.0,
+        "max_points": 20.0,
+        "reason": "no pool context \u2014 scored 0"
+      },
+      {
+        "name": "Distribution",
+        "points": 8.0,
+        "max_points": 20.0,
+        "reason": "holder concentration unavailable from CoinGecko and Solana RPC \u2014 neutral 8/20, flagged as unknown rather than assumed safe"
+      },
+      {
+        "name": "Authority safety",
+        "points": 20.0,
+        "max_points": 20.0,
+        "reason": "mint authority renounced (null on-chain); freeze authority renounced (null on-chain) (Solana RPC getAccountInfo)"
+      },
+      {
+        "name": "Age & stability",
+        "points": 0.0,
+        "max_points": 15.0,
+        "reason": "no pool context \u2014 scored 0"
+      }
+    ]
+  },
+  "coingecko": {
+    "pool_address": null,
+    "pool_name": null,
+    "dex": null,
+    "pool_created_at": null,
+    "reserve_in_usd": null,
+    "fdv_usd": null,
+    "market_cap_usd": null,
+    "base_token_price_usd": null,
+    "price_change_pct": {},
+    "volume_usd": {},
+    "token_price_usd": null,
+    "token_total_supply": null,
+    "gt_score": null
+  },
+  "solana_rpc": {
+    "authorities_known": true,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "decimals": 9,
+    "supply_ui": 0.0,
+    "error": null,
+    "largest_accounts_error": "getTokenLargestAccounts failed: RPC getTokenLargestAccounts still rate-limited after retries: HTTP 429 from RPC (getTokenLargestAccounts)"
+  },
+  "concentration": {
+    "top1_pct": null,
+    "top10_pct": null,
+    "source": null,
+    "supply_denominator_source": null
+  },
+  "attribution": "Market and on-chain data by CoinGecko API (https://www.coingecko.com/en/api)."
+}
