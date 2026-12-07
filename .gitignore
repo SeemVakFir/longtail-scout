@@ -1,0 +1,22 @@
+# Secrets — never commit API keys (leaked keys disqualify the hackathon entry)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Agent runtime data
+data/
+cache/
+*.sqlite3
+briefs/
+memos/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
