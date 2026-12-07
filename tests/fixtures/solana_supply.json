@@ -1,0 +1,1 @@
+{"_fixture":"SYNTHETIC TEST FIXTURE — mirrors a Solana JSON-RPC getTokenSupply response. NOT live data.","id":1,"jsonrpc":"2.0","result":{"context":{"apiVersion":"2.3.13","slot":301234570},"value":{"amount":"1000000000000000","decimals":6,"uiAmount":1000000000.0,"uiAmountString":"1000000000"}}}
