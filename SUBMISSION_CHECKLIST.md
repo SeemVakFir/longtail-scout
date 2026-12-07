@@ -25,7 +25,7 @@ only once they really exist (see steps below) — never before.
 | Requirement | Status | Notes |
 | --- | --- | --- |
 | Public GitHub repo | TODO-AGENT | Not created yet. No commit/push has been made. Agent creates the repo, then Sem checks it is public before submitting. |
-| Demo video ≤ 3 minutes, public link | TODO-SEM | Not recorded/uploaded yet. Sem records/uploads (YouTube/Loom/X); script is in PLAN.md. No video link exists yet — README Demo section still says TODO, on purpose. |
+| Demo video ≤ 3 minutes, public link | DONE | https://youtu.be/ugYu1qHHqGY — uploaded by Sem to YouTube 7 Dec 2026, publicly accessible, repo link and CoinGecko attribution in the description. |
 | README — Setup section + `.env.example` | DONE | Setup section is in README.md; `.env.example` exists in repo root. |
 | README — "How CoinGecko API is used" section | DONE | Present in README.md with endpoint table. |
 | README — "How Solana is used" section | DONE | Present in README.md (JSON-RPC cross-checks). |
